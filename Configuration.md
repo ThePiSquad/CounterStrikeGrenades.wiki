@@ -1,4 +1,3 @@
-# Configuration
 In version `1.2.*` or later, you can customize this mod's behavior via [Forge's server side config](https://docs.minecraftforge.net/en/1.20.1/misc/config/#registering-a-configuration).
 
 Config file for this mod is named `csgrenade-server.toml` under `saves/<save name>/serverconfig` folder

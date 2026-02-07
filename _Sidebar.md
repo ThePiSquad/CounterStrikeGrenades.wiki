@@ -1,8 +1,11 @@
 [Home](./Home)
 
+[Command](./Command)
+
 [Api](./Api)
 
 [Configuration](./Configuration)
 
-[Integration](./integrations/)
+Integrations
+- [Scorebaord](./integrations/Scoreboard)
 - [TACZ](./integrations/TACZ)
