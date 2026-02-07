@@ -4,7 +4,7 @@ Note that this is a **server-side** configuration file, meaning that when player
 
 Config file for this mod is named `csgrenade-server.toml` under `saves/<save name>/serverconfig` folder
 
-Check out the source file for all config entries and their explanations.
+The default config file will generate every time you create a world. This file contains all the config entries and their explanations.
 
-If you want a default config file, just create a new world and overwrite the old file with the new one.
+If you want to know all the config entries without downloading the mod, check out the [source file](https://github.com/ThePiSquad/CounterStrikeGrenades/blob/main/src/main/kotlin/club/pisquad/minecraft/csgrenades/config/ModConfig.kt)
 
