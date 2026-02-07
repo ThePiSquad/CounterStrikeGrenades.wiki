@@ -1,4 +1,4 @@
-## Crafting Grenades
+## Crafting Grenades in TACZ
 You can craft all grenades using TACZ's gun smith table. Notice that you can still craft them using crafting table.
 
 Grenades are listed under the `misc` section
