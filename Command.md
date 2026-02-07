@@ -1,4 +1,4 @@
-Following are commands are for debugging, visual adjustment and QoL toggles.
+Following are the commands for debugging, visual adjustment and QoL toggles.
 
 TO-DO
 
