@@ -1,8 +1,8 @@
-[Home](./Home.md)
+[Home](./Home)
 
-[Api](./Api.md)
+[Api](./Api)
 
-[Configuration](./Configuration.md)
+[Configuration](./Configuration)
 
 [Integration](./integrations/)
-- [TACZ](./integrations/TACZ.md)
+- [TACZ](./integrations/TACZ)
