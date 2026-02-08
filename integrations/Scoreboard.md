@@ -13,7 +13,7 @@ enum class ModObjectives(val objectiveName: String) {
 ```
 >No decoy?
 
-I don't remember if we have a auto init system. If errors are encountered, you can this command to init all objectives:
+I don't remember if we have a auto init system. If errors are encountered, you can use this command to init all objectives:
 
 ```bash
 csgrenades scoreboard init
